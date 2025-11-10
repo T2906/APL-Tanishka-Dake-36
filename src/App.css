@@ -1,0 +1,22 @@
+.app {
+  text-align: center;
+  transition: 0.3s;
+  padding-top: 100px;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+button {
+  margin: 10px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  color: white;
+}
+
+button:nth-child(1) { background: red; }
+button:nth-child(2) { background: green; }
+button:nth-child(3) { background: blue; }
+button:nth-child(4) { background: gray; }
